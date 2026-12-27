@@ -1,0 +1,13 @@
+model,actual_label,predicted_label,outcome,count
+Majority baseline,0,0,TN,1089
+Majority baseline,0,1,FP,0
+Majority baseline,1,0,FN,81
+Majority baseline,1,1,TP,0
+Logistic regression,0,0,TN,997
+Logistic regression,0,1,FP,92
+Logistic regression,1,0,FN,28
+Logistic regression,1,1,TP,53
+XGBoost,0,0,TN,1030
+XGBoost,0,1,FP,59
+XGBoost,1,0,FN,18
+XGBoost,1,1,TP,63

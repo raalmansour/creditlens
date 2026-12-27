@@ -1,0 +1,7 @@
+{
+  "name": "CreditLens Financial Research",
+  "dataColors": ["#087F69", "#386FA4", "#C46B37", "#8594A2", "#142F3D", "#ADC8C4"],
+  "background": "#F4F7F8",
+  "foreground": "#142F3D",
+  "tableAccent": "#087F69"
+}

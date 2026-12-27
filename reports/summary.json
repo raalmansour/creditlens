@@ -1,0 +1,97 @@
+{
+  "dataset": "UCI Polish Companies Bankruptcy, 5year.arff (one-year forecast)",
+  "raw_records": 5910,
+  "clean_records": 5850,
+  "duplicates_removed": 60,
+  "raw_missing_cells": 4666,
+  "raw_rows_with_missing": 2879,
+  "clean_positives": 408,
+  "feature_count": 67,
+  "excluded_source_features": {
+    "Attr24": "Three-year gross profit: timing relative to the prediction date is not explicit."
+  },
+  "split": {
+    "train": {
+      "n": 3510,
+      "positives": 245
+    },
+    "validation": {
+      "n": 1170,
+      "positives": 82
+    },
+    "test": {
+      "n": 1170,
+      "positives": 81
+    }
+  },
+  "random_seed": 42,
+  "threshold_method": "maximize F2 on validation; majority baseline threshold fixed at 0.5",
+  "model_selection": "highest validation average precision among the two trained classifiers",
+  "selected_model": "XGBoost",
+  "thresholds": {
+    "Majority baseline": 0.5,
+    "Logistic regression": 0.6275601313260504,
+    "XGBoost": 0.43356603384017944
+  },
+  "illustrative_true_positive_record": 5504,
+  "warning": "Historical anonymized Polish records; weighted classification scores are not calibrated default probabilities. No firm IDs/dates for temporal or group validation. Research only.",
+  "model_test_metrics": [
+    {
+      "model": "Majority baseline",
+      "split": "test",
+      "threshold": 0.5,
+      "accuracy": 0.9307692307692308,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f2": 0.0,
+      "average_precision": 0.06923076923076923,
+      "roc_auc": 0.5,
+      "tn": 1089,
+      "fp": 0,
+      "fn": 81,
+      "tp": 0,
+      "n": 1170,
+      "positive": 81
+    },
+    {
+      "model": "Logistic regression",
+      "split": "test",
+      "threshold": 0.6275601313260504,
+      "accuracy": 0.8974358974358975,
+      "balanced_accuracy": 0.7849199061320273,
+      "precision": 0.36551724137931035,
+      "recall": 0.654320987654321,
+      "f1": 0.4690265486725664,
+      "f2": 0.5650319829424307,
+      "average_precision": 0.45206754191543014,
+      "roc_auc": 0.8751147842056932,
+      "tn": 997,
+      "fp": 92,
+      "fn": 28,
+      "tp": 53,
+      "n": 1170,
+      "positive": 81
+    },
+    {
+      "model": "XGBoost",
+      "split": "test",
+      "threshold": 0.43356603384017944,
+      "accuracy": 0.9341880341880342,
+      "balanced_accuracy": 0.8617998163452709,
+      "precision": 0.5163934426229508,
+      "recall": 0.7777777777777778,
+      "f1": 0.6206896551724138,
+      "f2": 0.7062780269058296,
+      "average_precision": 0.7446013348060943,
+      "roc_auc": 0.9436168644922854,
+      "tn": 1030,
+      "fp": 59,
+      "fn": 18,
+      "tp": 63,
+      "n": 1170,
+      "positive": 81
+    }
+  ]
+}
